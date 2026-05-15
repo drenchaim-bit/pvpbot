@@ -1,0 +1,50 @@
+# =============================================
+# PracticeBot Configuration
+# =============================================
+
+general:
+  prefix: "&8[&bPracticeBot&8] "
+  default-health: 20.0
+  max-bots-per-player: 1
+  bot-name: "&c%player%'s Bot"
+
+difficulty:
+  easy:
+    attack-cooldown-ms: 1200
+    crit-chance: 0.1
+    wtap-chance: 0.0
+    combo-chance: 0.1
+    move-speed: 0.22
+    aggression: 0.5
+  medium:
+    attack-cooldown-ms: 900
+    crit-chance: 0.3
+    wtap-chance: 0.15
+    combo-chance: 0.3
+    move-speed: 0.26
+    aggression: 0.7
+  hard:
+    attack-cooldown-ms: 650
+    crit-chance: 0.55
+    wtap-chance: 0.35
+    combo-chance: 0.55
+    move-speed: 0.30
+    aggression: 0.85
+  hacker:
+    attack-cooldown-ms: 450
+    crit-chance: 0.85
+    wtap-chance: 0.70
+    combo-chance: 0.80
+    move-speed: 0.35
+    aggression: 1.0
+
+messages:
+  bot-spawned: "&aBot muvaffaqiyatli chiqarildi!"
+  bot-removed: "&cBot olib tashlandi."
+  bot-already-exists: "&eNeechta bot bor allaqachon. Avval /bot remove qiling."
+  no-bot: "&cSizda hech qanday bot yo'q."
+  difficulty-set: "&aDifficulty: &e%difficulty% &ao'rnatildi."
+  health-set: "&aBot salomatligi: &e%health% &ao'rnatildi."
+  reach-set: "&aBot masofasi: &e%reach% &ao'rnatildi."
+  no-permission: "&cBunga ruxsatingiz yo'q."
+  invalid-difficulty: "&cNoto'g'ri qiyinchilik! easy/medium/hard/hacker ishlating."

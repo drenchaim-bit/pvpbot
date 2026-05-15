@@ -1,0 +1,27 @@
+name: PracticeBot
+version: '${project.version}'
+main: uz.practicebot.PracticeBotPlugin
+api-version: '1.21'
+description: Advanced PvP Training Bot
+author: PracticeBot
+website: https://github.com/practicebot
+
+commands:
+  bot:
+    description: PracticeBot main command
+    usage: /bot <spawn|remove|difficulty|reach|health|info|help>
+    aliases: [practicebot, pbot, pvpbot]
+
+permissions:
+  practicebot.use:
+    description: Allows using /bot commands
+    default: true
+  practicebot.admin:
+    description: Admin commands
+    default: op
+  practicebot.difficulty.hard:
+    description: Access to Hard difficulty
+    default: true
+  practicebot.difficulty.hacker:
+    description: Access to Hacker difficulty
+    default: op
